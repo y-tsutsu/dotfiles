@@ -3,4 +3,4 @@
 set WORK=%~dp0
 cd /d %WORK%
 
-sudo winget install -e --id=sharkdp.bat
+winget install -e --id=sharkdp.bat
