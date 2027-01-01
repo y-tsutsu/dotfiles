@@ -47,7 +47,7 @@ install_development_tools() {
 
 install_languages() {
     # python
-    sudo apt install -y libsqlite3-dev libreadline-dev libgdbm-dev zlib1g-dev libbz2-dev sqlite3 tk-dev zip libssl-dev libffi-dev wget \
+    sudo apt install -y libsqlite3-dev libreadline-dev libgdbm-dev zlib1g-dev libbz2-dev sqlite3 tk-dev zip unzip libssl-dev libffi-dev wget \
         llvm libncursesw5-dev xz-utils  libxml2-dev libxmlsec1-dev liblzma-dev
     git clone https://github.com/pyenv/pyenv.git $HOME/.pyenv
     git clone https://github.com/pyenv/pyenv-update.git $HOME/.pyenv/plugins/pyenv-update
@@ -94,6 +94,9 @@ install_languages() {
 
     # node(npm)
     sudo apt install -y nodejs npm
+
+    # Codex CLI
+    sudo npm install -g @openai/codex
 
     # Rust
     curl https://sh.rustup.rs -sSf | sh -s -- -y
