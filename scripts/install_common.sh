@@ -69,8 +69,8 @@ install_languages() {
     export GOENV_ROOT=$HOME/.goenv
     export PATH=$GOENV_ROOT/bin:$PATH
     eval "$(goenv init -)"
-    goenv install 1.26.4
-    goenv global 1.26.4
+    goenv install 1.27.5
+    goenv global 1.27.5
     goenv rehash
     mkdir $HOME/dev
     export PATH=$GOROOT/bin:$PATH
