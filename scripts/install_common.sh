@@ -82,13 +82,13 @@ install_languages() {
     go install golang.org/x/tools/cmd/godoc@latest
     go install github.com/jessevdk/go-assets-builder@latest
     cd /tmp/
-    wget https://github.com/x-motemen/ghq/releases/download/v1.7.1/ghq_linux_amd64.zip
-    wget https://github.com/peco/peco/releases/download/v0.5.11/peco_linux_amd64.tar.gz
+    wget https://github.com/x-motemen/ghq/releases/download/v1.12.0/ghq_linux_amd64.zip
+    wget https://github.com/peco/peco/releases/download/v0.6.0/peco_0.6.0_linux_amd64.tar.gz
     wget https://github.com/golang/dep/releases/download/v0.5.4/dep-linux-amd64
     unzip ghq_linux_amd64.zip
     mv ghq_linux_amd64/ghq $GOPATH/bin/.
-    tar -axvf peco_linux_amd64.tar.gz
-    mv peco_linux_amd64/peco $GOPATH/bin/.
+    tar xvf peco_0.6.0_linux_amd64.tar.gz
+    mv peco $GOPATH/bin/.
     chmod 755 dep-linux-amd64
     mv dep-linux-amd64 $GOPATH/bin/dep
 
